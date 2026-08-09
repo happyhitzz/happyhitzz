@@ -19,9 +19,9 @@
 
 I enjoy learning new things and building useful tools. My core interests span across various domains, including network automation, system administration, and creating helpful scripts that make life easier. I'm always looking to improve my skills and dive deeper into high-performance networking and security.
 
-*   🔭 I’m currently working on **Network Automation & Security Tools** (like my `wireguard-auto-installer`)
-*   🌱 I’m currently learning more about **Advanced Python & eBPF**
-*   👯 I’m looking to collaborate on **Open-source networking projects**
+*   🔭 I'm currently working on **Network Automation & Security Tools** (like my `wireguard-auto-installer`)
+*   🌱 I'm currently learning more about **Advanced Python & eBPF**
+*   👯 I'm looking to collaborate on **Open-source networking projects**
 *   💬 Ask me about **Linux, Bash scripting, and WireGuard VPNs**
 *   ⚡ Fun fact: I love automating repetitive tasks!
 
@@ -63,10 +63,9 @@ I enjoy learning new things and building useful tools. My core interests span ac
 
 ---
 
-### 📌 Featured Projects & Scripts
+### 📌 Featured Projects
 
 *   🚀 [**WireGuard Auto-Installer**](https://github.com/happyhitzz/wireguard-auto-installer) - A fully automated, interactive bash script to install and manage a WireGuard VPN server with advanced features like ad-blocking DNS and smart client management.
-*   🛡️ [**OVH VPS Kernel Hardening Script**](ovh_ddos_kernel_hardening.sh) - A custom sysctl tuning script designed to maximize DDoS protection on OVH infrastructure by optimizing TCP connection management, enabling SYN cookies, and configuring BBR congestion control.
 *   🛡️ **DDoS & XDP Guard** - Private projects focused on high-performance eBPF-based packet filtering and advanced DDoS detection.
 
 ---
