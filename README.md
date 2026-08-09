@@ -63,9 +63,10 @@ I enjoy learning new things and building useful tools. My core interests span ac
 
 ---
 
-### 📌 Featured Projects
+### 📌 Featured Projects & Scripts
 
 *   🚀 [**WireGuard Auto-Installer**](https://github.com/happyhitzz/wireguard-auto-installer) - A fully automated, interactive bash script to install and manage a WireGuard VPN server with advanced features like ad-blocking DNS and smart client management.
+*   🛡️ [**OVH VPS Kernel Hardening Script**](ovh_ddos_kernel_hardening.sh) - A custom sysctl tuning script designed to maximize DDoS protection on OVH infrastructure by optimizing TCP connection management, enabling SYN cookies, and configuring BBR congestion control.
 *   🛡️ **DDoS & XDP Guard** - Private projects focused on high-performance eBPF-based packet filtering and advanced DDoS detection.
 
 ---
